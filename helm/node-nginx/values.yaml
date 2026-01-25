@@ -1,0 +1,19 @@
+node:
+  name: node-app
+  image: my-node-app
+  port: 3000
+  replicas: 1
+
+nginx:
+  name: nginx-app
+  image: my-nginx
+  port: 80
+  replicas: 1
+
+service:
+  node:
+    name: node-service
+    type: ClusterIP
+  nginx:
+    name: nginx-service
+    type: NodePort

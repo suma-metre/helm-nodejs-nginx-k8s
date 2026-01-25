@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ .Values.service.node.name }}
+spec:
+  type: {{ .Values.service.node.type }}
+  selector:
+    app: {{ .Values.node.name }}
+  ports:
+    - port: {{ .Values.node.port }}
+      targetPort: {{ .Values.node.port }}
