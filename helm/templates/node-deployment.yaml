@@ -16,4 +16,4 @@ spec:
         - name: {{ .Values.node.name }}
           image: {{ .Values.node.image }}
           ports:
-            - containerPort: 3002
+            - containerPort: {{ .Values.node.port }}
